@@ -1,11 +1,56 @@
-# Sample Snack app
+# TH02 – Ứng dụng danh sách học liệu lấy từ REST API
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+## 1. Giới thiệu
+Ứng dụng React Native sử dụng REST API để lấy dữ liệu bài viết từ JSONPlaceholder và hiển thị dưới dạng danh sách học liệu.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## 2. Chức năng
+- Lấy dữ liệu từ REST API bằng `fetch()`.
+- Hiển thị danh sách bằng `FlatList`.
+- Hiển thị trạng thái đang tải dữ liệu.
+- Xử lý lỗi khi kết nối API thất bại.
+- Tìm kiếm học liệu theo tiêu đề hoặc nội dung mô tả.
+- Tải lại dữ liệu bằng nút **Tải lại**.
+- Hiển thị thông báo khi không tìm thấy kết quả.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## 3. Công nghệ sử dụng
+- React Native
+- Expo Snack
+- JavaScript
+- REST API
+- React Hooks: `useState`, `useEffect`
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## 4. API sử dụng
+JSONPlaceholder Posts API:
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+https://jsonplaceholder.typicode.com/posts
+
+Các trường dữ liệu sử dụng:
+- `id`: Mã học liệu.
+- `title`: Tiêu đề.
+- `body`: Nội dung mô tả.
+
+## 5. Cấu trúc dự án
+```text
+TH02-Course-API/
+├── App.js
+├── index.js
+├── app.json
+├── package.json
+├── README.md
+└── src/
+    ├── api/
+    │   └── coursesApi.js
+    └── components/
+        └── CourseCard.js
+```
+
+## 6. Cách chạy
+1. Mở dự án trên Expo Snack.
+2. Kết nối Internet.
+3. Chạy ứng dụng trên trình duyệt hoặc Expo Go.
+4. Kiểm tra danh sách, tìm kiếm, tải lại và xử lý lỗi kết nối.
+
+## 7. Kết quả
+Ứng dụng lấy dữ liệu trực tiếp từ API, hiển thị danh sách học liệu và hỗ trợ tìm kiếm, tải lại dữ liệu cũng như xử lý các trạng thái tải và lỗi.
+
+## 8. Mã Nguồn 
